@@ -23,5 +23,5 @@ jobs:
           gh release create "build-${build}" cifrando.exe icon.png latest.json \
             --target main \
             --title "Cifrando 1.0.${build}" \
-            --notes "App para Windows 10 e 11. Abra o cifrando.exe e, se o Windows mostrar \"O Windows protegeu o computador\", clique em Mais informações → Executar assim mesmo." \
+            --notes "App para Windows 10 e 11. Abra o cifrando.exe e, se o Windows mostrar \"O Windows protegeu o computador\", clique em Mais informações → Executar assim mesmo. Outras plataformas e novidades: https://cifrando.vercel.app/baixar" \
             --latest
