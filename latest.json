@@ -1,0 +1,11 @@
+{
+  "version": "1.0.104",
+  "notes": "Cifrando 1.0.104",
+  "pub_date": "2026-12-16T16:23:25.268Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaDZoQm9JQ0VTc24wZFVlR2VHR2hLYWcvMDJJbjJaVEtKZ2V3Y3VkV2xnMUx0VTlFbURKQmNINUhMRmxxN0N6TXhFakVldkdHOUhmRi9NMUlMQ1h0S2FoQXhLcjJVa1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM4MjA1CWZpbGU6Q2lmcmFuZG9fMS4wLjEwNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEwNApxTUx2WCtkNVZHRWFFRUgxb1VlWjZCVlV6T2VmbTJKazBYbFdFd1RVVkVBY2JjcURoNmNVekZQYUZnQXJ1WHRncnNTS2RxTjY5S0lEQjgrNHVHMGdEZz09Cg==",
+      "url": "https://github.com/galenomoon/cifrando-windows-releases/releases/download/build-104/cifrando.exe"
+    }
+  }
+}

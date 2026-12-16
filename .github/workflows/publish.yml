@@ -1,0 +1,27 @@
+name: publicar
+on:
+  push:
+    branches: [incoming]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: incoming
+      - name: Criar release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          build=$(cat BUILD)
+          if gh release view "build-${build}" >/dev/null 2>&1; then
+            echo "build-${build} já publicado"
+            exit 0
+          fi
+          gh release create "build-${build}" cifrando.exe icon.png latest.json \
+            --target main \
+            --title "Cifrando 1.0.${build}" \
+            --notes "App para Windows 10 e 11. Abra o cifrando.exe e, se o Windows mostrar \"O Windows protegeu o computador\", clique em Mais informações → Executar assim mesmo. Outras plataformas e novidades: https://cifrando.vercel.app/baixar" \
+            --latest
